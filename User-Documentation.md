@@ -19,8 +19,8 @@ You will now be on the OnBoarding Page
 7. Enter a **Display Name** (this is a name that is shown to others and can be anything you want).
 8. Enter a **@username** (this is a unique name used to identify your account).
 9. Select your hometown.
-10. Add a bio 
-11. Click 'Save Profile'
+10. Add a bio.
+11. Click 'Save Profile'.
 
 # C. [Features](#features)
 - **Community Connections**: Participate in local events and find people with shared interests.
@@ -40,7 +40,9 @@ The **Home Page** is your main hub for viewing and creating local posts. Clickin
 4. Click 'Post Buzz'.
 
 ## Events Page
+The **Events Page** lets users view/create local events. Events can be signed up for to claim a spot in attendance and receive reminders through push notifications  
 
+### Creating an Event
 
 # E. [Troubleshooting](#troubleshooting)
 
