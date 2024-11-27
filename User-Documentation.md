@@ -8,9 +8,24 @@
 2. Search for **Beehive Buzz**.
 3. Tap "Install" to download and install the app.
 
+### Setting Up Your Account
+1. Open the **Beehive Buzz** app.
+2. Enter a valid email address.
+3. Enter a password.
+4. Confirm password.
+5. Click 'Sign Up'.
+
 # C. [Features](#features)
+- **Community Connections**: Participate in local events and find people with shared interests.
+- **Push Notifications**: Stay informed about important updates and events in your area.
+- **Social Features**: Comment, like, and connect with others to engage with your community.
+
 
 # D. [Navigating the App](#navigating-the-app)
+
+### Home Screen
+The **Home Screen** is your main hub for viewing and creating local posts.
+
 
 # E. [Troubleshooting](#troubleshooting)
 
