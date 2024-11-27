@@ -23,7 +23,7 @@ Welcome to Beehive Buzz, a quick and easy way to find engaging local events and 
 
 # D. [Navigating the App](#navigating-the-app)
 
-## Home Screen
+## Home Page
 The **Home Screen** is your main hub for viewing and creating local posts. Clicking the '**^**' on the top right of the screen allows posts to be sorted by **Most Recent, Most Liked, and Distance**. Post filtering can be adjusted between 5 and 50 miles. 
 
 ### Creating a Post
@@ -31,6 +31,8 @@ The **Home Screen** is your main hub for viewing and creating local posts. Click
 2. Click on the **Body** TextField.
 3. Write your post.
 4. Click 'Post Buzz'.
+
+## Events Page
 
 
 # E. [Troubleshooting](#troubleshooting)
