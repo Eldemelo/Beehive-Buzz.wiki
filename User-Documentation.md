@@ -4,6 +4,9 @@
 # B. [Getting Started](#getting-started)
 
 ### Downloading the App
+1. Open the Google Play Store on your Android device or web browser.
+2. Search for **Beehive Buzz**.
+3. Tap "Install" to download and install the app.
 
 # C. [Features](#features)
 
