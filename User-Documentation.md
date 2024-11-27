@@ -1,3 +1,14 @@
+# **Beehive Buzz User Documentation**
+
+## Table of Contents
+1. [Overview](#overview)
+2. [Getting Started](#getting-started)
+3. [Features](#features)
+4. [Navigating the App](#navigating-the-app)
+5. [Troubleshooting](#troubleshooting)
+6. [FAQ](#faq)
+7. [Contact Support](#contact-support)
+
 # A. [Overview](#overview)
 Welcome to Beehive Buzz, a quick and easy way to find engaging local events and integrate yourself into your local community
 
@@ -22,6 +33,13 @@ You will now be on the OnBoarding Page
 10. Add a bio.
 11. Click 'Save Profile'.
 
+## Logging In (Already have an account)
+1. Click the 'Login' Tab.
+2. Enter your email address.
+3. Enter your password.
+4. Confirm your password.
+5. Click 'Login', 
+
 # C. [Features](#features)
 - **Community Connections**: Participate in local events and find people with shared interests.
 - **Push Notifications**: Stay informed about important updates and events in your area.
@@ -35,9 +53,8 @@ The **Home Page** is your main hub for viewing and creating local posts. Clickin
 
 ### Creating a Post
 1. Tap the **New Post** button at the bottom of the screen.
-2. Click on the **Body** TextField.
-3. Write your post.
-4. Click 'Post Buzz'.
+2. Write your post in the **Body** TextField.
+3. Click 'Post Buzz'.
 
 ## Events Page
 The **Events Page** lets users view/create local events. Events can be signed up for to claim a spot in attendance and receive reminders through push notifications  
