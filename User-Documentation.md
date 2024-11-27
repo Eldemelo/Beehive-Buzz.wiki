@@ -1,14 +1,5 @@
 # **Beehive Buzz User Documentation**
 
-## Table of Contents
-1. [Overview](#overview)
-2. [Getting Started](#getting-started)
-3. [Features](#features)
-4. [Navigating the App](#navigating-the-app)
-5. [Troubleshooting](#troubleshooting)
-6. [FAQ](#faq)
-7. [Contact Support](#contact-support)
-
 # A. [Overview](#overview)
 Welcome to Beehive Buzz, a quick and easy way to find engaging local events and integrate yourself into your local community
 
@@ -60,6 +51,24 @@ The **Home Page** is your main hub for viewing and creating local posts. Clickin
 The **Events Page** lets users view/create local events. Events can be signed up for to claim a spot in attendance and receive reminders through push notifications  
 
 ### Creating an Event
+1. Enter a name for your event.
+2. Enter the location of your event. 
+3. Enter a date and time for your event.
+4. Add a description to your event (This likely leads to more attendees at your event).
+5. Click 'Post Event'.
+
+## Profile Page
+The **Profile Page** is where you can view your own account, including your profile picture, hometown, bio, Buzz posts, and liked posts.
+
+##Settings
+On the **Settings** page, users can edit their profile or sign out.
+
+### Edit Profile
+1. Click 'Edit Profile'.
+2. Here you can change your profile picture, display name, @username, Hometown, and bio.
+
+### Sign Out 
+1. Click 'Log Out'.
 
 # E. [Troubleshooting](#troubleshooting)
 
