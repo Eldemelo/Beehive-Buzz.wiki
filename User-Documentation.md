@@ -74,5 +74,10 @@ On the **Settings** page, users can edit their profile or sign out.
 
 # F. [FAQ](#faq)
 
+### How do I reset my password?
+
+### Can I use the app offline?
+This app needs a wifi connection and location data to be used.
+
 # G. [Contact Support](#contact-support)
 
