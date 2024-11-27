@@ -24,9 +24,9 @@
 # D. [Navigating the App](#navigating-the-app)
 
 ### Home Screen
-The **Home Screen** is your main hub for viewing and creating local posts. Clicking the **^** on the top right of the screen allows posts to be sorted by **Most Recent, Most Liked, and Distance**. Post filtering can be adjusted between 5 and 50 miles. 
+The **Home Screen** is your main hub for viewing and creating local posts. Clicking the '**^**' on the top right of the screen allows posts to be sorted by **Most Recent, Most Liked, and Distance**. Post filtering can be adjusted between 5 and 50 miles. 
 
-### Creating a Post
+#### Creating a Post
 1. Tap the **New Post** button at the bottom of the screen.
 2. Click on the **Body** TextField.
 3. Write your post.
