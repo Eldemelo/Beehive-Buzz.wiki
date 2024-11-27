@@ -14,6 +14,13 @@ Welcome to Beehive Buzz, a quick and easy way to find engaging local events and 
 3. Enter a password.
 4. Confirm password.
 5. Click 'Sign Up'.
+You will now be on the OnBoarding Page
+6. Enter a profile picture.
+7. Enter a **Display Name** (this is a name that is shown to others and can be anything you want).
+8. Enter a **@username** (this is a unique name used to identify your account).
+9. Select your hometown.
+10. Add a bio 
+11. Click 'Save Profile'
 
 # C. [Features](#features)
 - **Community Connections**: Participate in local events and find people with shared interests.
