@@ -26,6 +26,12 @@
 ### Home Screen
 The **Home Screen** is your main hub for viewing and creating local posts.
 
+### Creating a Post
+1. Tap the **New Post** button at the bottom of the screen.
+2. Click on the **Body** TextField.
+3. Write your post.
+4. Click 'Post Buzz'.
+
 
 # E. [Troubleshooting](#troubleshooting)
 
