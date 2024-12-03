@@ -72,10 +72,10 @@ On the **Settings** page, users can edit their profile or sign out.
 # E. [Troubleshooting](#troubleshooting)
 
 # F. [FAQ](#faq)
-### How do I edit my account
+### How do I edit my account?
 1. Click the settings Tab on the bottom of the screen.
 2. Click 'Edit Profile.
-3, Here you can change your profile picture, display name, @username, Hometown, and bio.
+3. Here you can change your profile picture, display name, @username, Hometown, and bio.
 ### How do I reset my password?
 
 ### Can I use the app offline?
