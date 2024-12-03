@@ -82,5 +82,5 @@ On the **Settings** page, users can edit their profile or sign out.
 Beehive Buzz needs a wifi connection and location data to function properly.
 
 # G. [Contact Support](#contact-support)
-Email Beehive Buzz at support@beehive.com for any questions!
+Email Beehive Buzz at support@beehivebuzz.com for any questions!
 
