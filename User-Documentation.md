@@ -69,9 +69,7 @@ On the **Settings** page, users can edit their profile or sign out.
 ### Sign Out 
 1. Click 'Log Out'.
 
-# E. [Troubleshooting](#troubleshooting)
-
-# F. [FAQ](#faq)
+# E. [FAQ](#faq)
 ### How do I edit my account?
 1. Click the settings Tab on the bottom of the screen.
 2. Click 'Edit Profile.
@@ -81,6 +79,6 @@ On the **Settings** page, users can edit their profile or sign out.
 ### Can I use the app offline?
 Beehive Buzz needs a wifi connection and location data to function properly.
 
-# G. [Contact Support](#contact-support)
+# F. [Contact Support](#contact-support)
 Email Beehive Buzz at support@beehivebuzz.com for any questions!
 
