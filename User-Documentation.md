@@ -33,7 +33,6 @@ You will now be on the OnBoarding Page
 
 # C. [Features](#features)
 - **Community Connections**: Participate in local events and find people with shared interests.
-- **Push Notifications**: Stay informed about important updates and events in your area.
 - **Social Features**: Comment, like, and connect with others to engage with your community.
 
 
@@ -73,11 +72,15 @@ On the **Settings** page, users can edit their profile or sign out.
 # E. [Troubleshooting](#troubleshooting)
 
 # F. [FAQ](#faq)
-
+### How do I edit my account
+1. Click the settings Tab on the bottom of the screen.
+2. Click 'Edit Profile.
+3, Here you can change your profile picture, display name, @username, Hometown, and bio.
 ### How do I reset my password?
 
 ### Can I use the app offline?
-This app needs a wifi connection and location data to be used.
+Beehive Buzz needs a wifi connection and location data to function properly.
 
 # G. [Contact Support](#contact-support)
+Email Beehive Buzz at support@beehive.com for any questions!
 
