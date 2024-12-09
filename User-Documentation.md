@@ -59,7 +59,7 @@ The **Events Page** lets users view/create local events. Events can be signed up
 ## Profile Page
 The **Profile Page** is where you can view your own account, including your profile picture, hometown, bio, Buzz posts, and liked posts.
 
-##Settings
+## Settings
 On the **Settings** page, users can edit their profile or sign out.
 
 ### Edit Profile
