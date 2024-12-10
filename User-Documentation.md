@@ -77,7 +77,7 @@ On the **Settings** page, users can edit their profile or sign out.
 ### How do I reset my password?
 
 ### Can I use the app offline?
-Beehive Buzz needs a wifi connection and location data to function properly.
+Beehive Buzz needs an internet connection and location data to function properly.
 
 # F. [Contact Support](#contact-support)
 Email Beehive Buzz at support@beehivebuzz.com for any questions!
