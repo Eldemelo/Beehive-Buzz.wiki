@@ -263,7 +263,7 @@
 ![image](https://github.com/user-attachments/assets/a218e8f8-bff4-4455-a615-ae2aa62ef5a7)
 * Authentication: Both APIs require a key, which are in the FlutterFlow.
 
-# G. Backend Services (INCOMPLETE)
+# G. Backend Services
 * Purpose: Beehive Buzz uses Google Firebase for its authentication and Google Firestore for its data storage. These services enable us to have full user authentication and store a decent amount of data completely free of charge. 
 * Authentication: Google Firebase allows for simple email/password authentication. This is currently the only way to sign in, although we may add a sign in with Google option in the future. 
 * Cloud Functions:  Our application does not use any Cloud Functions.
@@ -273,4 +273,4 @@
 * Metrics/Analytics:  Our metrics and analytics are collected by Firebase, in the Firebase Analytics tab. A lot of information is collected here automatically while our app is in use. 
 ![image](https://github.com/user-attachments/assets/3b57d7e6-0c6e-444d-84a1-28e29978a4fe)
 
-* Remote Configuration: Beehive Buzz does not utilize Remote COnfiguration.
+* Remote Configuration: Beehive Buzz does not utilize Remote Configuration.
