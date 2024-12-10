@@ -9,15 +9,15 @@
 * Purpose: Our app features various custom FlutterFlow components for User Posts, User Comments, Event Posts, as well as the various dropdown menus and post creation pages. 
 * Architecture Diagram: 
   * Post: 
-  ![image](https://github.com/user-attachments/assets/2b82b1b0-4ef9-4ea4-bd7c-8a83ad20eb73)
+![image](https://github.com/user-attachments/assets/2b82b1b0-4ef9-4ea4-bd7c-8a83ad20eb73)
   * Event: 
-  ![image](https://github.com/user-attachments/assets/e371335b-a830-4a6b-a880-b40bc3ec16d6)
+![image](https://github.com/user-attachments/assets/e371335b-a830-4a6b-a880-b40bc3ec16d6)
   * Filter Dropdown: 
-  ![image](https://github.com/user-attachments/assets/852f901a-4a3f-49c9-82fa-d600ea05eb3c)
+![image](https://github.com/user-attachments/assets/852f901a-4a3f-49c9-82fa-d600ea05eb3c)
   * User Comments: 
-  ![image](https://github.com/user-attachments/assets/f41d6804-5f66-4193-97b1-669c8f6c8a8d)
+![image](https://github.com/user-attachments/assets/f41d6804-5f66-4193-97b1-669c8f6c8a8d)
   * Delete Post Dropdown: 
-  ![image](https://github.com/user-attachments/assets/6d08c20b-ec2e-4827-8ab0-c3694a32c90c)
+![image](https://github.com/user-attachments/assets/6d08c20b-ec2e-4827-8ab0-c3694a32c90c)
 * Frontend Architecture: The frontend arcitecture is all made in FlutterFlow. There are Custom FlutterFlow Components for User Posts, User Comments, Event Posts, Filter Dropdown, Delete Post Dropdown, and New Comments, all of which pop up on their respective pages when their respective buttons are clicked.
 * Backend Architecture: Our backend is hosted in Google's Firebase Console. This includes a Firestore Database which all User Documents, Post Documents, and Event Documents are written to and read from. These are accessible by FlutterFlow and allow our app to store lots of data. 
 
